@@ -10,4 +10,11 @@ const authController = require("../controller/auth.controller");
 
 */
 router.post("/register", authController.userRegisterController);
+/* the api key for user login is:
+
+    /api/auth/login
+
+*/
+router.post("/login", authController.userLoginController);
+
 module.exports = router;
